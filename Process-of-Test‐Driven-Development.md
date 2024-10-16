@@ -23,10 +23,12 @@ const LoginButton = () => {
   )
 }
 
-export default LoginButton```
+export default LoginButton
+```
 
 Now we create a LoginButton test file in the "__tests__" folder and import screen, render, fireEvent as we intend to test that its components render on the screen, and then the LoginButton actually works when it is clicked.
-`import { screen, render, fireEvent } from '@testing-library/react'
+```ts
+import { screen, render, fireEvent } from '@testing-library/react'
 
 describe('Login Button', () => {
   it('should render', () => {
@@ -34,21 +36,25 @@ describe('Login Button', () => {
   })
 })
 
-`
+```
 
 Let's write a test, and run it:
-`describe('Login Button', () => {
+```ts
+
+describe('Login Button', () => {
   it('should render on screen', () => {
     render(<LoginButton />)
     const button = screen.getByRole('button', { name: /login/i })
     expect(button).toBeInTheDocument()
-  })`
+  })
+```
 
 And you'd expect it to fail because there's nothing in the button component yet.
 ![image](https://github.com/user-attachments/assets/bd6b9714-34cf-48aa-bb51-edc3f7c639ab)
 
 Let's write a few tests to test the functionality including the POST request.
-`describe('Login Button', () => {
+```ts
+describe('Login Button', () => {
   it('should render on screen', () => {
     render(<LoginButton />)
     const button = screen.getByRole('button', { name: /login/i })
@@ -84,10 +90,12 @@ Let's write a few tests to test the functionality including the POST request.
       body: JSON.stringify({ email: mockEmail, password: mockPassword }),
     })
   })
-})`
+})
+```
 
 You'll run it again and it fails. Now let's code the actual code that aims to pass these tests.
-`'use client'
+```ts
+'use client'
 
 import { useState } from 'react'
 import { Button } from "@/components/ui/button"
@@ -146,7 +154,8 @@ export default function LoginButton({
       {isLoading ? 'Logging in...' : 'Login'}
     </Button>
   )
-}`
+}
+```
 
 Now all the tests pass! You can now move on to the next component, but still start with the same process.
 ![image](https://github.com/user-attachments/assets/8694a2fb-a99a-447d-a2bd-314f3bb64f88)
