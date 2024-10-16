@@ -5,4 +5,4 @@
 [TDD Tutorial](https://github.com/Dreamsoft-CPU/RawMats/wiki/Process-of-Test‐Driven-Development)
 
 # Requirements
-[Period Report Format](https://github.com/Dreamsoft-CPU/RawMats/wiki/Self‐report-Issue-Format)\
+[Period Report Format](https://github.com/Dreamsoft-CPU/RawMats/wiki/Self‐report-Issue-Format)
