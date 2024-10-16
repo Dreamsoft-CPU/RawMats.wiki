@@ -1,3 +1,3 @@
-# Software Architecture Document
+# Architecture Document
 
 # Development Workflows
