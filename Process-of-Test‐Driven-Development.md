@@ -14,7 +14,8 @@ We are current following this format as we are basing off a high-fidelity design
 The repository already includes the dependencies and have already been set up for the environment of the project itself. To take you through the process, and yes this is for the development team, here is an example.
 
 We are gonna create an example LoginButton component.
-`import React from 'react'
+```ts
+import React from 'react'
 
 const LoginButton = () => {
   return (
@@ -22,7 +23,7 @@ const LoginButton = () => {
   )
 }
 
-export default LoginButton`
+export default LoginButton```
 
 Now we create a LoginButton test file in the "__tests__" folder and import screen, render, fireEvent as we intend to test that its components render on the screen, and then the LoginButton actually works when it is clicked.
 `import { screen, render, fireEvent } from '@testing-library/react'
