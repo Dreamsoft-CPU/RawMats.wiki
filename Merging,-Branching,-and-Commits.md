@@ -5,8 +5,11 @@ The project will follow feature branch development, where features shall be merg
 ### Production Branch
 The main branch will serve as the production branch, meaning that this will be the branch to be deployed on our hosting services. Making changes to this branch will require reviews from all members on the development team. There will be no direct commits on this branch, as enforced by our rules.
 
+### Staging Branch
+The staging branch will serve as the phase where tests and its following dependencies are removed. This is where actions are applied before it is finally merged to the main production branch.
+
 ### Development Branch
-The development branch shall serve as the "staging" branch where all feature branches will be merged to. Features will require 2 reviews before being merged to the development branch. All tests will be conducted here as well, but GitHub Workflows will remove all test related folders when merging to production to remain efficient in deployment.
+The development branch will be where all feature branches will be merged to. Features will require 2 reviews before being merged to the development branch. All tests will be conducted here as well, as this is where the setup files and testing dependencies are found.
 
 ## Branching
 ### Feature Branches
