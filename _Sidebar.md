@@ -6,5 +6,5 @@
 [Lazy Loading](https://github.com/Dreamsoft-CPU/RawMats/wiki/Implementing-Lazy-Loading)
 
 # Requirements
-[Period Report Format](https://github.com/Dreamsoft-CPU/RawMats/wiki/Self‐report-Issue-Format)
+[Period Report Format](https://github.com/Dreamsoft-CPU/RawMats/wiki/Self‐report-Issue-Format)\
 [Scrum Definitions](https://github.com/Dreamsoft-CPU/RawMats/wiki/Scrum-Definitions)
