@@ -7,3 +7,4 @@
 
 # Requirements
 [Period Report Format](https://github.com/Dreamsoft-CPU/RawMats/wiki/Self‐report-Issue-Format)
+[Scrum Definitions](https://github.com/Dreamsoft-CPU/RawMats/wiki/Scrum-Definitions)
