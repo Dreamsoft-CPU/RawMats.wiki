@@ -3,7 +3,7 @@
 # Development Workflows
 [Development Style](https://github.com/Dreamsoft-CPU/RawMats/wiki/Merging,-Branching,-and-Commits)\
 [TDD Tutorial](https://github.com/Dreamsoft-CPU/RawMats/wiki/Process-of-Test‐Driven-Development)\
-[Lazy Loading](https://github.com/Dreamsoft-CPU/RawMats/wiki/Implementing-Lazy-Loading)
+[Lazy Loading](https://github.com/Dreamsoft-CPU/RawMats/wiki/Implementing-Lazy-Loading)\
 [Error Handling 101](https://github.com/Dreamsoft-CPU/RawMats/wiki/Error-Handling)
 
 # Requirements
