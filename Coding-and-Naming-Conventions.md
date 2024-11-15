@@ -3,19 +3,20 @@ Apart from the JavaScript/TypeScript naming conventions, there are some others I
 
 ## Folder Structure and Naming
 
-app\
-x|\
-x|---> [route-name] (For pages and API)\
-x|---> components\
-x|xxxxxxxxx|\
-x|xxxxxxxxx|---------> [ComponentName] (PascalCase) -> Function should also be like this.\
-x|xxxxxxxxx|---------> [NestedFolders] -> Should follow the same naming scheme\
-x|\
-x|---> utils -> For common functions/classes\
-xxxxxxxxx|\
-xxxxxxxxx|----> [ClassName] (PascalCase) -> Functions or Classes inside should also be like this.
+```graphql
+./src/app 
+  ├─ app/[route-name] - # This is for APIs and Pages
+  ├─ app/components
+  │  ├─ [NestedFolders] - #  Global CSS styles
+  │  └─ [ComponentName] - # We follow the PascalCase format
+  └─ app/utils - # Functions or Classes inside should also be like this.
+     └─ [ClassName] - # We follow the PascalCase format as well for this
+```
 
 ## App Folder Coding Conventions
 ### Function Declaration
-- We prefer to use the arrow function over the usual function declaration\
-**const function = () => {}**
+> [!NOTE]  
+> We prefer arrow functions over the usual function declaration
+```ts
+const functionName = () => {}
+```
