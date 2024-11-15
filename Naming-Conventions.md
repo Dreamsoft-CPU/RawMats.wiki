@@ -4,13 +4,13 @@ Apart from the JavaScript/TypeScript naming conventions, there are some others I
 ## Folder Structure and Naming
 
 app
- |
- |---> [route-name] (For pages and API)
- |---> components
- |         |
- |         ---------> [ComponentName] (PascalCase) -> Function should also be like this.
- |          ---------> [NestedFolders] -> Should follow the same naming scheme
- |
- |---> utils -> For common functions/classes
-         |
+ |\
+ |---> [route-name] (For pages and API)\
+ |---> components\
+ |         |\
+ |         ---------> [ComponentName] (PascalCase) -> Function should also be like this.\
+ |          ---------> [NestedFolders] -> Should follow the same naming scheme\
+ |\
+ |---> utils -> For common functions/classes\
+         |\
          |----> [ClassName] (PascalCase) -> Functions or Classes inside should also be like this.
