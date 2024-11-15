@@ -14,3 +14,8 @@ x|\
 x|---> utils -> For common functions/classes\
 xxxxxxxxx|\
 xxxxxxxxx|----> [ClassName] (PascalCase) -> Functions or Classes inside should also be like this.
+
+## App Folder Coding Conventions
+### Function Declaration
+- We prefer to use the arrow function over the usual function declaration\
+**const function = () => {}**
