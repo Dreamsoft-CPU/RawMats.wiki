@@ -8,8 +8,8 @@ x|\
 x|---> [route-name] (For pages and API)\
 x|---> components\
 x|xxxxxxxxx|\
-x|xxxxxxxxx---------> [ComponentName] (PascalCase) -> Function should also be like this.\
-x|xxxxxxxxx---------> [NestedFolders] -> Should follow the same naming scheme\
+x|xxxxxxxxx|---------> [ComponentName] (PascalCase) -> Function should also be like this.\
+x|xxxxxxxxx|---------> [NestedFolders] -> Should follow the same naming scheme\
 x|\
 x|---> utils -> For common functions/classes\
 xxxxxxxxx|\
