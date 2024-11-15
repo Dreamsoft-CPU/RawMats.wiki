@@ -5,8 +5,6 @@
 > [!IMPORTANT]  
 > We are current following this format as we are basing off a high-fidelity design. If we code the tests first that base off the UI/UX design we have made, we ensure our application's code actually follows the design we have made for it.
 
-### Why are we following this format?
-
 
 ### Dependencies
 - Jest
