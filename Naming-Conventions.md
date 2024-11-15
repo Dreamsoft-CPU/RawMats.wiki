@@ -3,14 +3,14 @@ Apart from the JavaScript/TypeScript naming conventions, there are some others I
 
 ## Folder Structure and Naming
 
-app
- |\
- |---> [route-name] (For pages and API)\
- |---> components\
- |xxxxxxxxx|\
- |xxxxxxxxx---------> [ComponentName] (PascalCase) -> Function should also be like this.\
- |xxxxxxxxx---------> [NestedFolders] -> Should follow the same naming scheme\
- |\
- |---> utils -> For common functions/classes\
- xxxxxxxx|\
- xxxxxxxx|----> [ClassName] (PascalCase) -> Functions or Classes inside should also be like this.
+app\
+x|\
+x|---> [route-name] (For pages and API)\
+x|---> components\
+x|xxxxxxxxx|\
+x|xxxxxxxxx---------> [ComponentName] (PascalCase) -> Function should also be like this.\
+x|xxxxxxxxx---------> [NestedFolders] -> Should follow the same naming scheme\
+x|\
+x|---> utils -> For common functions/classes\
+xxxxxxxxx|\
+xxxxxxxxx|----> [ClassName] (PascalCase) -> Functions or Classes inside should also be like this.
