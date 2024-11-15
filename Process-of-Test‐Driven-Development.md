@@ -161,8 +161,9 @@ export default function LoginButton({
 Now all the tests pass! You can now move on to the next component, but still start with the same process.
 ![image](https://github.com/user-attachments/assets/8694a2fb-a99a-447d-a2bd-314f3bb64f88)
 
-## Extras
-It would also be good if you have coverage reports just like in the last image given. It will be useful to check how many lines in your code you actually covered. More coverage, better results. Thank you for reading this page. Happy coding!
+> [!TIP]
+> It would also be good if you have coverage reports just like in the last image given. It will be useful to check how many lines in your code you actually covered. More coverage, better results. Thank you for reading this page. Happy coding!
+
 
 
 
