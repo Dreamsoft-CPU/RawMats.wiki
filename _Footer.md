@@ -1,1 +1,1 @@
-![logo](https://github.com/user-attachments/assets/582847f6-c03a-4b49-b695-91ca3787bca1)
+![Transparent Text Only](https://github.com/user-attachments/assets/8674b136-12bf-4197-9e91-343b9aa175b5)
